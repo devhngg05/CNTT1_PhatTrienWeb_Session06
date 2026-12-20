@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Len Sợi Nhỏ – Đặt móc khóa len</title>
+  </head>
+  <body>
+    <header>
+      <p>Len Sợi Nhỏ</p>
+      <nav>
+        <ul>
+          <li><a href="#mau-moc-khoa">Mẫu móc khóa</a></li>
+          <li><a href="#dat-hang">Đặt hàng</a></li>
+          <li><a href="#hoi-dap">Hỏi đáp</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Đặt móc khóa len tự đan</h1>
+      <p>Mỗi chiếc móc khóa được đan tay trong ba ngày. Đặt trước thứ Năm, nhận vào thứ Hai tuần sau.</p>
+      <section id="mau-moc-khoa">
+        <h2>Mẫu móc khóa</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Mẫu</th>
+              <th>Màu có sẵn</th>
+              <th>Giá</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Con mèo</td>
+              <td>Cam, xám</td>
+              <td>35.000 đồng</td>
+            </tr>
+            <tr>
+              <td>Quả bơ</td>
+              <td>Xanh lá</td>
+              <td>30.000 đồng</td>
+            </tr>
+            <tr>
+              <td>Đám mây</td>
+              <td>Trắng, xanh dương</td>
+              <td>30.000 đồng</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section id="dat-hang">
+        <h2>Đặt hàng</h2>
+        <form action="/dat-moc-khoa" method="post">
+          <p>
+            <label for="ho-ten">Họ tên</label>
+            <input type="text" id="ho-ten" name="ho_ten" minlength="2" required>
+          </p>
+          <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="ten@example.com" required>
+          </p>
+          <p>
+            <label for="so-dien-thoai">Số điện thoại</label>
+            <input type="tel" id="so-dien-thoai" name="so_dien_thoai" pattern="0[0-9]{9}" placeholder="0912345678" required>
+          </p>
+          <p>
+            <label for="mau">Mẫu</label>
+            <select id="mau" name="mau">
+              <option value="con_meo">Con mèo</option>
+              <option value="qua_bo">Quả bơ</option>
+              <option value="dam_may">Đám mây</option>
+            </select>
+          </p>
+          <p>
+            <label for="so-luong">Số lượng</label>
+            <input type="number" id="so-luong" name="so_luong" min="1" max="5" value="1" required>
+          </p>
+          <p>
+            Cách nhận hàng:
+            <input type="radio" id="nhan-tai-lop" name="cach_nhan" value="tai_lop" required>
+            <label for="nhan-tai-lop">Nhận tại lớp</label>
+            <input type="radio" id="giao-tan-noi" name="cach_nhan" value="giao_tan_noi">
+            <label for="giao-tan-noi">Giao tận nơi</label>
+          </p>
+          <p>
+            <label for="ghi-chu">Ghi chú</label>
+            <textarea id="ghi-chu" name="ghi_chu" maxlength="150"></textarea>
+          </p>
+          <button type="submit">Gửi đơn</button>
+          <button type="reset">Nhập lại</button>
+        </form>
+      </section>
+    </main>
+    <aside id="hoi-dap">
+      <h2>Hỏi đáp</h2>
+      <p>Muốn đổi màu len thì ghi vào ô Ghi chú; mỗi đơn đổi được một màu.</p>
+    </aside>
+    <footer>
+      <p>Len Sợi Nhỏ nhận đơn trong nhóm lớp, trả tiền khi nhận hàng.</p>
+    </footer>
+  </body>
+</html>
